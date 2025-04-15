@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  moeda: MyString
+  valor: 1.5
+  data: 2025-04-09
+  user: one
+
+two:
+  moeda: MyString
+  valor: 1.5
+  data: 2025-04-09
+  user: two

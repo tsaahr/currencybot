@@ -1,0 +1,5 @@
+cotacao_diaria_job:
+  cron: "02 13 * * *"  # 13:02 UTC = 10:02 Brasília
+  class: "CotacaoDiariaJob"
+  queue: default
+  description: "Executa a cotação diária às 10:02 horário de Brasília"

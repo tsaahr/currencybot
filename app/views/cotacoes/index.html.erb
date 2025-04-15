@@ -1,0 +1,11 @@
+<h1>Cotações de Moedas</h1>
+
+<ul>
+  <li><strong>Dólar (USD):</strong> <%= @cotacoes[:usd]+"R$" %></li>
+  <li><strong>Euro (EUR):</strong> <%= @cotacoes[:eur]+"R$" %></li>
+  <li><strong>Bitcoin (BTC):</strong> <%= @cotacoes[:btc]+"R$" %></li>
+</ul>
+
+<div>
+    <%= line_chart({"2025-01-01" => 2, "2025-01-02" => 3}) %>
+</div>
