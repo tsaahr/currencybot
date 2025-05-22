@@ -19,7 +19,7 @@ gem "jbuilder"
 
 gem "devise"
 gem "sidekiq", "~> 7.2"
-gem "sidekiq-scheduler", "~> 5.0"
+gem "sidekiq-scheduler", "~> 6.0"
 gem "twilio-ruby"
 gem "pry"
 gem "dotenv-rails"
